@@ -141,11 +141,11 @@ curl -u admin:secret "http://localhost:8000/api/v1/projects?status=ACTIVE&page=1
 
 | ID | Title | Artist |
 |---|---|---|
-| `27992` | A Sunday on La Grande Jatte | Georges Seurat |
-| `111628` | American Gothic | Grant Wood |
-| `20684` | The Bedroom | Vincent van Gogh |
-| `16487` | A Bar at the Folies-Bergère | Édouard Manet |
-| `14586` | Nighthawks | Edward Hopper |
+| `27992` | A Sunday on La Grande Jatte — 1884 | Georges Seurat |
+| `111628` | Nighthawks | Edward Hopper |
+| `20684` | Paris Street; Rainy Day | Gustave Caillebotte |
+| `16487` | The Bay of Marseille, Seen from L'Estaque | Paul Cézanne |
+| `14586` | The Poet's Garden | Vincent van Gogh |
 
 ---
 
